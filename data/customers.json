@@ -1,0 +1,14 @@
+{
+  "as_of": "2026-12-03",
+  "customers": {
+    "C1001": {"name": "Asha Verma", "plan": "Home", "speed_mbps": 150, "billing": "monthly", "status": "active", "pincode": "122001", "amount_due": 799, "due_date": "2026-12-10", "autopay": false, "activated_on": "2025-06-14", "phone": "98100-00101"},
+    "C1002": {"name": "Rohan Mehta", "plan": "Pro", "speed_mbps": 300, "billing": "monthly", "status": "active", "pincode": "110017", "amount_due": 1199, "due_date": "2026-12-10", "autopay": true, "activated_on": "2024-11-02", "phone": "98100-00202"},
+    "C1003": {"name": "Meera Iyer", "plan": "Lite", "speed_mbps": 50, "billing": "monthly", "status": "suspended", "suspended_reason": "bill unpaid after the 20th", "pincode": "560034", "amount_due": 599, "amount_due_note": "499 plan charge + 100 late fee, for November", "due_date": "2026-11-10", "autopay": false, "activated_on": "2025-01-20", "phone": "98100-00303"},
+    "C1004": {"name": "Kabir Singh", "plan": "Giga", "speed_mbps": 1000, "billing": "annual", "status": "active", "pincode": "400001", "amount_due": 0, "due_date": null, "autopay": false, "activated_on": "2026-04-01", "paid_until": "2027-03-31", "phone": "98100-00404"},
+    "C1005": {"name": "Fatima Khan", "plan": "Home", "speed_mbps": 150, "billing": "monthly", "status": "active", "pincode": "122002", "amount_due": 0, "due_date": "2026-12-10", "autopay": false, "activated_on": "2026-11-30", "phone": "98100-00505"}
+  },
+  "outages": {
+    "110017": {"type": "unplanned", "started": "2026-12-03T06:00", "expected_restoration": "2026-12-03T18:00", "cause": "fibre cut on the main line"},
+    "560034": {"type": "planned maintenance", "started": "2026-12-04T01:00", "expected_restoration": "2026-12-04T05:00", "cause": "network upgrade"}
+  }
+}
